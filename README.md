@@ -1,15 +1,15 @@
 # Toluwase Ogunsola
 
-**Backend engineer: distributed systems, concurrency control, and AI infrastructure.**
+**Backend and AI engineer: distributed systems, concurrency control, and AI infrastructure.**
 TypeScript · Go · Python · PostgreSQL · Redis
 
-Three years building backend systems where the hard part is staying correct under concurrency and failure: shared budgets that can't be overspent by racing processes, ledgers that can't be edited after the fact, and LLM traffic that keeps flowing when a provider goes down. Currently a backend engineering intern at BirthdayMessaging, and a Computer Science student at FUTA.
+Three years building backend systems where the hard part is staying correct under concurrency and failure: shared budgets that can't be overspent by racing processes, ledgers that can't be edited after the fact, and LLM traffic that keeps flowing when a provider goes down. Currently an AI Engineer at Drytis, a backend engineering intern at BirthdayMessaging, and a Computer Science student at FUTA.
 
 I write the failure cases down. Every project below has tests that run against real Redis or Postgres, architecture decision records for the trade-offs, and where I make a performance or correctness claim, a reproducible measurement behind it.
 
 [Email](mailto:oluwaseyiogunsola90@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ogunsola-toluwase-697727376/) · [Portfolio](https://portfolio-five-orcin-3go8vhmpm0.vercel.app/)
 
-**Based in Nigeria (WAT, UTC+1). Open to global remote roles and contract engineering work.**
+**Based in Nigeria (WAT, UTC+1). Open to full-time, part-time, and contract roles, including remote. Available to relocate immediately for onsite and hybrid roles with visa sponsorship.**
 
 ---
 
@@ -83,7 +83,19 @@ Calendar-aware meeting prep, prospect research, voice-memo capture, post-meeting
 
 ---
 
+## Open source
+
+**[pg-boss](https://github.com/timgit/pg-boss)**, a Postgres-backed job queue for Node.js (4.1k stars) · [merged PR #1025](https://github.com/timgit/pg-boss/pull/1025)
+
+Fixed dependents of a dead-lettered flow parent staying blocked forever after `redrive()`, by moving dependency rows to the re-created job and flagging it as blocking in one SQL statement. Applied the same fix transactionally on the distributed path, with 4 regression tests (8 cases).
+
+---
+
 ## Experience
+
+**AI Engineer, Drytis** · Nov 2026 – present
+
+Part of an AI engineering team that delivers AI solutions to clients on a request-driven basis.
 
 **Backend Engineering Intern, BirthdayMessaging** · Oct 2026 – present
 
@@ -113,5 +125,5 @@ Built the backend for a new mobile app on top of the company's published Chrome 
 **Data:** PostgreSQL (RPCs, triggers, advisory locks, row-level locking, RLS), Redis (Lua scripting, sorted sets, distributed locks), Supabase
 **Async and real-time:** BullMQ, notification outbox pattern, Socket.IO / WebSockets, scheduled jobs
 **AI infrastructure:** multi-provider routing and failover, response caching, token budgeting, streaming, cost gating
-**Security:** JWT, refresh-token rotation, AES-256-GCM, RBAC, enumeration-resistant error handling
-**Delivery:** Docker, GitHub Actions (including `go test -race` against real services), Jest, Vitest, Pytest, Prometheus, Grafana, Sentry, Vercel, Fly.io
+**Security:** JWT, refresh-token rotation, AES-256-GCM, RBAC, tenant isolation, enumeration-resistant error handling
+**Delivery:** AWS, Docker, GitHub Actions (including `go test -race` against real services), Jest, Vitest, Pytest, Prometheus, Grafana, Sentry, Vercel, Fly.io
