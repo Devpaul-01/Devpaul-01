@@ -85,6 +85,10 @@ Calendar-aware meeting prep, prospect research, voice-memo capture, post-meeting
 
 ## Open source
 
+**[OpenTelemetry Go](https://github.com/open-telemetry/opentelemetry-go)**, the Go API and SDK for OpenTelemetry (6.6k stars) · [merged PR #9632](https://github.com/open-telemetry/opentelemetry-go/pull/9632)
+
+Fixed the shared OTLP exporter retry loop checking `MaxElapsedTime` against the server-provided throttle instead of the delay it actually waits (the larger of throttle and exponential backoff), which let exporters sleep past their retry budget and send another export. Corrected the shared template and all six generated trace, metric, and log exporters (HTTP and gRPC), resolving [#8781](https://github.com/open-telemetry/opentelemetry-go/issues/8781). Added 3 regression tests, including a throttle-dominated case requested in review; merged with 50 passing CI checks.
+
 **[pg-boss](https://github.com/timgit/pg-boss)**, a Postgres-backed job queue for Node.js (4.1k stars) · [merged PR #1025](https://github.com/timgit/pg-boss/pull/1025)
 
 Fixed dependents of a dead-lettered flow parent staying blocked forever after `redrive()`, by moving dependency rows to the re-created job and flagging it as blocking in one SQL statement. Applied the same fix transactionally on the distributed path, with 4 regression tests (8 cases).
