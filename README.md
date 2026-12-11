@@ -61,7 +61,7 @@ An append-only ledger with a 124-operation REST API (OpenAPI), 23 tables, 21 ADR
 ---
 
 ### [StudyHub](https://github.com/Devpaul-01/Studyhub): real-time peer-learning platform with an AI study assistant
-`Python` `Flask` `PostgreSQL` `Redis` `Socket.IO` · [Live demo](https://studyhub-two-psi.vercel.app/)
+`Python` `Flask` `PostgreSQL` `Redis` `Socket.IO` · 
 
 A social feed, live co-study sessions, and an AI assistant, built to run correctly across multiple gunicorn workers. 84 test files and over 1,370 test functions.
 
