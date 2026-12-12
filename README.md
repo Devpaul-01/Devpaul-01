@@ -93,6 +93,10 @@ Fixed the shared OTLP exporter retry loop checking `MaxElapsedTime` against the 
 
 Fixed dependents of a dead-lettered flow parent staying blocked forever after `redrive()`, by moving dependency rows to the re-created job and flagging it as blocking in one SQL statement. Applied the same fix transactionally on the distributed path, with 4 regression tests (8 cases).
 
+**[Graphile Worker](https://github.com/graphile/worker)**, a high-performance Node.js/PostgreSQL job queue (2.5k stars) · [merged PR #660](https://github.com/graphile/worker/pull/660)
+
+Fixed an unbounded heap leak ([#658](https://github.com/graphile/worker/issues/658)) where a module-level `Map` cache kept every `run()`'s options object reachable for the life of the process, by switching it to a `WeakMap` so entries are released together with their options. Reproduced about 12 KB of heap growth per `run()` and confirmed it falls under 1 KB after the fix; merged with 26 passing CI checks.
+
 ---
 
 ## Experience
