@@ -87,7 +87,7 @@ Calendar-aware meeting prep, prospect research, voice-memo capture, post-meeting
 
 **[OpenTelemetry Go](https://github.com/open-telemetry/opentelemetry-go)**, the Go API and SDK for OpenTelemetry (6.6k stars) · [merged PR #9632](https://github.com/open-telemetry/opentelemetry-go/pull/9632)
 
-Fixed the shared OTLP exporter retry loop checking `MaxElapsedTime` against the server-provided throttle instead of the delay it actually waits (the larger of throttle and exponential backoff), which let exporters sleep past their retry budget and send another export. Corrected the shared template and all six generated trace, metric, and log exporters (HTTP and gRPC), resolving [#8781](https://github.com/open-telemetry/opentelemetry-go/issues/8781). Added 3 regression tests, including a throttle-dominated case requested in review; merged with 50 passing CI checks.
+Fixed the shared OTLP exporter retry loop checking `MaxElapsedTime` against the server-provided throttle instead of the delay it actually waits (the larger of throttle and exponential backoff), which let exporters sleep past their retry budget and send another export. Corrected the shared template and all six generated trace, metric, and log exporters (HTTP and gRPC), resolving [#8781](https://github.com/open-telemetry/opentelemetry-go/issues/8781). Added 3 regression tests, including a throttle-dominated case requested in review.
 
 **[pg-boss](https://github.com/timgit/pg-boss)**, a Postgres-backed job queue for Node.js (4.1k stars) · [merged PR #1025](https://github.com/timgit/pg-boss/pull/1025)
 
@@ -95,7 +95,7 @@ Fixed dependents of a dead-lettered flow parent staying blocked forever after `r
 
 **[Graphile Worker](https://github.com/graphile/worker)**, a high-performance Node.js/PostgreSQL job queue (2.5k stars) · [merged PR #660](https://github.com/graphile/worker/pull/660)
 
-Fixed an unbounded heap leak ([#658](https://github.com/graphile/worker/issues/658)) where a module-level `Map` cache kept every `run()`'s options object reachable for the life of the process, by switching it to a `WeakMap` so entries are released together with their options. Reproduced about 12 KB of heap growth per `run()` and confirmed it falls under 1 KB after the fix; merged with 26 passing CI checks.
+Fixed an unbounded heap leak ([#658](https://github.com/graphile/worker/issues/658)) where a module-level `Map` cache kept every `run()`'s options object reachable for the life of the process, by switching it to a `WeakMap` so entries are released together with their options. Reproduced about 12 KB of heap growth per `run()` and confirmed it falls under 1 KB after the fix.
 
 ---
 
@@ -103,7 +103,7 @@ Fixed an unbounded heap leak ([#658](https://github.com/graphile/worker/issues/6
 
 **AI Engineer, Drytis** · Nov 2026 – present
 
-Part of an AI engineering team that delivers AI solutions to clients on a request-driven basis.
+Joined the AI engineering team, currently completing onboarding ahead of client-facing engineering assignments.
 
 **Backend Engineering Intern, BirthdayMessaging** · Oct 2026 – present
 
